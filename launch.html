@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>PerpX launch</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap"><link rel="stylesheet" href="style.css">
+<style>main{max-width:760px;margin:0 auto;padding:56px 20px 90px}h1{font-size:clamp(38px,7vw,64px);margin-bottom:20px}main p{margin:0 0 16px;color:#c9c9ce}ol{list-style:none;padding:0;margin:32px 0}li{border-top:1px solid var(--l);padding:18px 0;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;align-items:center}li div{flex:1 1 320px}li b{display:block;font-weight:600}li small{color:var(--g);font-size:14px;overflow-wrap:anywhere}label.ok{display:flex;gap:12px;align-items:flex-start;margin:20px 0;font-weight:400}label.ok input{width:22px;height:22px;flex:none;accent-color:#fff}#note{min-height:3em}pre{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid var(--l);padding:16px;border-radius:10px;font-size:14px}</style></head>
+<body><main><h1>Launch PerpX on X Layer</h1>
+<p>This puts the contracts on X Layer mainnet, where they handle real money. They have not been audited. Nobody can change or remove them afterwards.</p>
+<p>Your wallet signs each step, and this page never sees your key. This is a private run: only the wallet that signs can trade or add money, and that can’t be changed later. It can also stop new trades. Deposits stop at <b id="cap"></b>.</p>
+<label class="ok"><input type="checkbox" id="ok"><span>I understand that a bug could lose every dollar I put in.</span></label>
+<button class="btn" id="connect" disabled>Connect wallet</button><ol id="steps"></ol><p id="note" role="status"></p><pre id="out" hidden></pre></main>
+<script type="module" src="launch.js"></script></body></html>

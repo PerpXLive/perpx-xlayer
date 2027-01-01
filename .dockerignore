@@ -1,0 +1,7 @@
+*
+!index.html
+!live.html
+!style.css
+!*.js
+launch.js
+!deploy/nginx.conf
